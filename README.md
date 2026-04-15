@@ -1,2 +1,2 @@
-# ESP32C3-Mini
-  Eagle library for ESP32 C3 Super Min
+# ESP32_C3_supermini.lib
+Eagle library for ESP32 C3 Super Mini
